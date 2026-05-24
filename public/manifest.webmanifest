@@ -1,0 +1,18 @@
+{
+  "name": "Obstetrix Clinical",
+  "short_name": "Obstetrix",
+  "description": "Aplicativo clínico obstétrico local-first para evolução e documentos automáticos de puerpério e pós-procedimento.",
+  "theme_color": "#0f766e",
+  "background_color": "#f4f8f7",
+  "display": "standalone",
+  "start_url": "/",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
